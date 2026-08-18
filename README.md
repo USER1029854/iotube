@@ -41,6 +41,7 @@ returning to a block explorer.
 | [`docs/integrity.md`](docs/integrity.md) | Byte-identity checks vs. real upstream (OpenZeppelin, Safe) |
 | [`docs/offchain-components.md`](docs/offchain-components.md) | The off-chain witness network in the trust path, and evidence limits |
 | [`UNRESOLVED.md`](UNRESOLVED.md) | **What remains genuinely unresolved**, each with what it might hide |
+| [`docs/SECURITY-AUDIT.md`](docs/SECURITY-AUDIT.md) | **Security audit** — full entry-point enumeration, state-dependency/composition analysis, verdict |
 | [`docs/addresses.json`](docs/addresses.json) | Machine-readable node list |
 
 ---
