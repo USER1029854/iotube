@@ -1,0 +1,146 @@
+{
+  "chain": "BSC (chainid 56)",
+  "generated_block": "~116597075",
+  "nodes": [
+    {
+      "key": "target_safe",
+      "address": "0xFBe9A4138AFDF1fA639a8c2818a0C4513fc4CE4B",
+      "name": "TokenSafe",
+      "role": "TARGET \u2014 custody vault holding the bridged reserves",
+      "path": "contracts/target/TokenSafe.sol",
+      "verified": true,
+      "runtime_size": 1259,
+      "runtime_keccak256": "0x59a7134d479440e09eff059e37f839a44748b48e955aeee571dae72abcb32b6b"
+    },
+    {
+      "key": "target_list",
+      "address": "0x0d793F4D4287265B9bdA86b7a4083193E8743b34",
+      "name": "TokenList",
+      "role": "TARGET sibling \u2014 deposit-side allowlist + min/max",
+      "path": "contracts/target/TokenList.sol",
+      "verified": true,
+      "runtime_size": 5647,
+      "runtime_keccak256": "0xb4b4dd93efdc849c7270d7c0d54c074eb60e4926635e4b7c850c6ba0f8935d29"
+    },
+    {
+      "key": "validator",
+      "address": "0x95c6f6af2c0fa069768203fda963d7626efc794a",
+      "name": "TransferValidatorWithPayload",
+      "role": "Owner of TokenSafe; releases funds on witness supermajority",
+      "path": "contracts/validator/TransferValidatorWithPayload.sol",
+      "verified": true,
+      "runtime_size": 5301,
+      "runtime_keccak256": "0x613886f3bc2ec4ac1d6fc156cc97d366522089f12985cfceffeab84d4a9a1b18"
+    },
+    {
+      "key": "witnesslist",
+      "address": "0x8119411f5a78f73784a1b87de43d452da4a1ee3f",
+      "name": "WitnessList",
+      "role": "Registry of trusted signers used by the validator",
+      "path": "contracts/witness/WitnessList.sol",
+      "verified": true,
+      "runtime_size": 3183,
+      "runtime_keccak256": "0x7ddb2453267605cc0e4db1d720a290584b590f57c29078608b72f1a9a75d0144"
+    },
+    {
+      "key": "safe_proxy",
+      "address": "0x39d5529a46443f197222b4251241dcb1292b44b6",
+      "name": "SafeProxy",
+      "role": "Gnosis Safe 3-of-5 multisig \u2014 owner of validator & witnessList",
+      "path": "contracts/authority/SafeProxy.sol",
+      "verified": true,
+      "runtime_size": 171,
+      "runtime_keccak256": "0xd7d408ebcd99b2b70be43e20253d6d92a8ea8fab29bd3be7f55b10032331fb4c"
+    },
+    {
+      "key": "safe_singleton",
+      "address": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "name": "SafeL2",
+      "role": "Canonical Safe v1.4.1 L2 singleton (delegatecall target of SafeProxy)",
+      "path": "contracts/authority/SafeL2_singleton.sol",
+      "verified": true,
+      "runtime_size": 24421,
+      "runtime_keccak256": "0xb1f926978a0f44a2c0ec8fe822418ae969bd8c3f18d61e5103100339894f81ff"
+    },
+    {
+      "key": "minterpool",
+      "address": "0xf72cfb704d49ac7bb7ffa420ae5f084c671a29be",
+      "name": "MinterPool",
+      "role": "pair[1] minter \u2014 mints the 11 wrapped assets; owned by validator",
+      "path": "contracts/pair1/MinterPool.sol",
+      "verified": true,
+      "runtime_size": 1067,
+      "runtime_keccak256": "0x9ba3a4f8b58dab723400d6f35369fe360d9a70ffde5838ceed62086bab79f8cb"
+    },
+    {
+      "key": "list_pair1",
+      "address": "0xa6ae9312d0aa3cc74d969fcd4806d7729a321ee3",
+      "name": "TokenList",
+      "role": "pair[1] allowlist (byte-identical to target TokenList)",
+      "path": "contracts/pair1/TokenList_pair1.sol",
+      "verified": true,
+      "runtime_size": 5647,
+      "runtime_keccak256": "0xb4b4dd93efdc849c7270d7c0d54c074eb60e4926635e4b7c850c6ba0f8935d29"
+    },
+    {
+      "key": "usdc",
+      "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+      "name": "BEP20UpgradeableProxy",
+      "role": "Binance-Peg USDC (upgradeable proxy) \u2014 held by safe",
+      "path": "contracts/tokens/USDC_BEP20UpgradeableProxy.sol",
+      "verified": true,
+      "runtime_size": 1596,
+      "runtime_keccak256": "0x56069ff2fd59ae482f7984aa894b6d3bc84cb910354dcda9cd6c828d61526914"
+    },
+    {
+      "key": "usdc_impl",
+      "address": "0xba5fe23f8a3a24bed3236f05f2fcf35fd0bf0b5c",
+      "name": "BEP20TokenImplementation",
+      "role": "USDC implementation",
+      "path": "contracts/tokens/USDC_impl.sol",
+      "verified": true,
+      "runtime_size": 5066,
+      "runtime_keccak256": "0xd2d7cf7504e1cb572af28476d45907fc30bee1297917bed153e6fbba125821a3"
+    },
+    {
+      "key": "usdt",
+      "address": "0x55d398326f99059fF775485246999027B3197955",
+      "name": "BEP20USDT",
+      "role": "Binance-Peg USDT \u2014 held by safe",
+      "path": "contracts/tokens/USDT_BEP20USDT.sol",
+      "verified": true,
+      "runtime_size": 4413,
+      "runtime_keccak256": "0x97a48aa4c129657440dafdacd4c836389734d28cc4a0ca7403e68da660a74a59"
+    },
+    {
+      "key": "wbnb",
+      "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "name": "WBNB",
+      "role": "Canonical WBNB \u2014 held by safe",
+      "path": "contracts/tokens/WBNB.sol",
+      "verified": true,
+      "runtime_size": 3124,
+      "runtime_keccak256": "0xb7d84205eaaf83ce7b3940c6beaad6d22790255e34a9a2b486aa8cdfff118fe6"
+    },
+    {
+      "key": "busd",
+      "address": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+      "name": "BEP20Token",
+      "role": "Binance-Peg BUSD \u2014 allowlisted (0 balance)",
+      "path": "contracts/tokens/BUSD_BEP20Token.sol",
+      "verified": true,
+      "runtime_size": 4413,
+      "runtime_keccak256": "0xd2417b9d5d4dab7c4b4aeeb9913a3e3e8d25c1a426849a8abdb5575d96e5dfcd"
+    },
+    {
+      "key": "cioshib",
+      "address": "0x52702a7301be185cc97bf3fe6d497a83e7772fde",
+      "name": "CrosschainERC20 (CIOSHIB)",
+      "role": "UNVERIFIED pair[1] wrapped token \u2014 recovered by decompilation",
+      "path": "recovered/CIOSHIB_0x52702a73/decompiled.sol",
+      "verified": false,
+      "runtime_size": 4884,
+      "runtime_keccak256": "0xcd68e614d8480602eb9e142d79e48bfd27f10db63c3beb6b556cc52db51da2fa"
+    }
+  ]
+}
